@@ -3,11 +3,11 @@
 html, body {
   height: 100%;
   margin: 0;
-  display: flex;
-  flex-direction: column;
 }
 
 body {
+  display: flex;
+  flex-direction: column;
   font-family: "Raleway", sans-serif;
   background-color: #850825;
   color: #fbccbf;
@@ -16,16 +16,23 @@ body {
   background-position: right top;
   background-repeat: repeat-y;
   text-align: center;
-  padding-bottom: 60px;
 }
 
-main, .calculation-box, .content {
+main {
   flex: 1;
 }
 
+footer {
+  background-color: #730720;
+  padding: 10px 0;
+  width: 100%;
+  text-align: center;
+}
+
+
 h1 {
   font-family: "Playfair Display", serif;
-  margin: 0 0 10px 0;
+  margin: 0 0 10px;
   color: #fcba63;
 }
 
@@ -34,7 +41,7 @@ h2 {
   font-size: 1em;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  margin: 15px 0 5px 0;
+  margin: 15px 0 5px;
 }
 
 h3 {
@@ -43,14 +50,14 @@ h3 {
 }
 
 p {
-  margin: 0 0 10px 0;
+  margin: 0 0 10px;
 }
 
 ul {
   list-style: none;
   padding: 0;
   max-width: 400px;
-  margin: 20px 0;
+  margin: 20px auto;
 }
 
 ul li {
@@ -76,7 +83,6 @@ ul li p {
 .button {
   background-color: #fbccbf;
   color: #850825;
-  border-color: #fbccbf;
   border-radius: 300px;
   transition: 0.3s linear;
   display: inline-block;
@@ -84,7 +90,6 @@ ul li p {
   margin-top: 10px;
   font-weight: 600;
   letter-spacing: 1px;
-  text-align: center;
   text-transform: uppercase;
   text-decoration: none;
 }
@@ -92,97 +97,94 @@ ul li p {
 .button:hover {
   background-color: #fcba63;
   color: #850825;
-  transition: 0.1s linear;
 }
 
-.navbar ul,
-.navbar li {
-    max-width: none;
-    width: auto;
-    margin: 0;
-    padding: 0;
-    background: none;
-}
-
+/* NAVBAR */
 .navbar {
-    background-color: #730720;
-    padding: 15px 30px;
-    width: 100%;
-    display: flex;
-    align-items: center;
+  background-color: #730720;
+  padding: 15px 30px;
+  width: 100%;
+  display: flex;
+  align-items: center;
 }
 
 .navbar .logo {
-    font-family: "Playfair Display", serif;
-    color: #fcba63;
-    font-size: 1.5em;
-    margin: 0;
-    margin-right: 48%;
+  font-family: "Playfair Display", serif;
+  color: #fcba63;
+  font-size: 1.5em;
+  margin-right: 38%;
+}
+
+.navbar ul, .navbar li {
+  max-width: none;
+  width: auto;
+  margin: 0;
+  padding: 0;
+  background: none;
 }
 
 .nav-links {
-    display: flex;
-    gap: 20px;
-    margin: 0;
-    padding: 0;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
 }
 
 .nav-links li {
-    background-color: transparent;
-    padding: 0;
-    margin: 0;
+  background: transparent;
 }
 
 .nav-links a {
-    color: #fbccbf;
-    text-decoration: none;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    font-weight: 700;
-    font-size: 0.85em;
-    padding: 10px 15px;
-    border-radius: 8px;
-    transition: 0.3s;
+  color: #fbccbf;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 700;
+  font-size: 0.85em;
+  padding: 10px 15px;
+  border-radius: 8px;
+  transition: 0.3s;
 }
 
 .nav-links a:hover {
-    background-color: rgba(255, 255, 255, 0.15);
+  background-color: rgba(255, 255, 255, 0.15);
 }
 
+/* FLOWER ITEM */
 .flower-item {
   max-width: 400px;
   width: 100%;
-  margin: 0 0 15px 0;
+  margin-bottom: 15px;
   padding: 15px;
   background-color: rgba(255, 255, 255, 0.05);
   border-radius: 8px;
 }
+
+/* CALC BOX */
 .calculation-box {
   max-width: 400px;
   width: 100%;
   background-color: rgba(255, 255, 255, 0.05);
   border-radius: 8px;
   padding: 90px;
-  text-align: center; 
-  margin: 50px auto; 
-}
-
-.calculation-box h2,
-.calculation-box p,
-.calculation-box p strong {
-  text-align: center; 
-  margin: 5px 0; 
+  text-align: center;
+  margin: 50px auto;
 }
 
 .calculation-box h2 {
   color: #fbccbf;
   font-family: "Playfair Display", serif;
-  font-size: 1em;
-  margin-bottom: 10px;
+  font-size: 2em;
+  margin-bottom: 30px;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+  background-color: rgba(255, 182, 193, 0.2); 
+  padding: 15px 25px;
+  border-radius: 12px;
+  display: inline-block; 
 }
 
 .calculation-box p {
-  background-color: transparent;
+  background: transparent;
   font-size: 16px;
 }
 
@@ -191,6 +193,7 @@ ul li p {
   font-size: 16px;
 }
 
+/* FOOTER */
 footer {
   background-color: #730720;
   color: #fbccbf;
@@ -200,13 +203,81 @@ footer {
   box-shadow: 0 -2px 5px rgba(0,0,0,0.2);
 }
 
-
+/* HEADER */
 .main-header {
-  color: #fbccbf; 
-  padding: 30px 10px; 
-  text-align: center; 
-  background-image: url("../img/flower.png"); 
+  color: #fbccbf;
+  padding: 30px 10px;
+  text-align: center;
+  background-image: url("../img/flower.png");
   background-size: 200px 300px;
   background-position: right top;
   background-repeat: no-repeat;
+}
+
+/* STOCK TABLE */
+.stock-table {
+  width: 100%;
+  max-width: 850px;
+  margin: 30px auto;
+  border-collapse: collapse;
+  color: #fbccbf;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.stock-table th {
+  background-color: #730720;
+  color: #fcba63;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 700;
+  padding: 15px;
+  font-size: 0.85em;
+  text-align: center;
+}
+
+.stock-table td {
+  padding: 15px;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.9em;
+}
+
+.stock-table tr:last-child td {
+  border-bottom: none;
+}
+
+.stock-table tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.stock-table tr:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  transition: 0.3s ease;
+}
+
+.stock-table td:nth-child(3) {
+  font-weight: 700;
+  color: #ffc400;
+}
+
+.calcbox {
+  max-width: 900px !important;
+  padding: 40px;
+  background-color: rgba(255,255,255,0.05);
+  border-radius: 12px;
+  margin: 50px auto;
+}
+
+.calcbox h2 {
+  color: #fbccbf;
+  font-family: "Playfair Display", serif;
+  font-size: 2em;
+  margin-bottom: 30px;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+  background-color: rgba(255, 182, 193, 0.2); 
+  padding: 15px 25px;
+  border-radius: 12px;
+  display: inline-block; 
 }

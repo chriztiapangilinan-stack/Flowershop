@@ -22,8 +22,7 @@ $university = "Holy Angel University";
 <?php include 'header.php'; ?>
 
 <div class="calculation-box">
-    <h2>Welcome to <?= $shopName ?></h2>
-    <h3>Premium Selection</h3>
+    <h2>Premium Selection</h2>
 
     <?php foreach($flowers as $f): ?>
         <div class="flower-item">

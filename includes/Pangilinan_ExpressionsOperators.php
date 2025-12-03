@@ -4,8 +4,8 @@ $ownerName = "Chriztia Nicole Pangilinan";
 $university = "Holy Angel University";
 $roseQty = 3;
 $tulipQty = 5;
-$daisyQty = 2; // Added another flower
-$orchidQty = 4; // Added another flower
+$daisyQty = 2; 
+$orchidQty = 4; 
 
 $totalQty = $roseQty + $tulipQty + $daisyQty + $orchidQty;
 $moreRoses = $roseQty > $tulipQty;
@@ -19,7 +19,6 @@ if ($totalQty > 15) {
     $stockMessage = "Warning: Low flower stock!";
 }
 
-// Flower details with description and price
 $flowers = [
     ["name" => "Roses", "qty" => $roseQty, "price" => 50, "desc" => "Classic red roses, symbol of love."],
     ["name" => "Tulips", "qty" => $tulipQty, "price" => 40, "desc" => "Bright and colorful tulips for all occasions."],
